@@ -1,0 +1,6 @@
+{
+  "name": "KonsulJurusan BK - Riska Puspita, S.Pd",
+  "description": "Aplikasi konsultasi pemilihan 4 jurusan kuliah berbasis nilai rapor SMA, TKA, MBTI, dan Holland Karir oleh Guru BK Riska Puspita, S.Pd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
